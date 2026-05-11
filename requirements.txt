@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+langchain-core
+langchain-text-splitters
+chainlit
+chromadb
+pymupdf
+pymupdf4llm
+rank_bm25
+fastapi
+python-dotenv
+tiktoken
+sentence-transformers
+ollama
